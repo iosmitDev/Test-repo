@@ -14,7 +14,11 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Button("Tap me") {
+
                 print("Hi")
+
+                print("Pino")
+
             }
         }
         .padding()
