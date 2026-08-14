@@ -23,6 +23,9 @@ struct ContentView: View {
         }
         .padding()
     }
+    func addTestData() {
+        
+    }
 }
 
 #Preview {
